@@ -1,4 +1,5 @@
 import { replaceInFile } from "replace-in-file";
+import * as process from 'process';
 
 export async function replaceTokens(
   tokenPrefix: string,
